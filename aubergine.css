@@ -143,3 +143,8 @@ html .thumb { border-radius: 12px; }
 /* the "Break it" hand: brand pink with a soft glow instead of the yellow emoji.
    Painting the emoji with text-shadow makes it the same pink on every phone and computer. */
 .nudge { color: transparent; text-shadow: 0 0 0 #E07A96; filter: drop-shadow(0 0 10px rgba(224, 122, 150, .7)); }
+
+/* gradient words that sit on their own (PRODUCT in the hero, AND in Wins and Losses) are flex items,
+   so the gradient was trimmed to the tight .8 line box and cut off the letter bottoms.
+   Extra padding paints the whole letter; the matching negative margin keeps the layout unchanged. */
+html .display .line2 > .pri { padding: .06em 0 .1em; margin: -.06em 0 -.1em; }
