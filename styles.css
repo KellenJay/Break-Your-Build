@@ -379,7 +379,7 @@ section[id] { scroll-margin-top: 0; }
 @media (max-width: 820px) {
   .hero, .strip, .split, .row, .contact, .byb-top, .duo, .mini, .foot { grid-template-columns: minmax(0, 1fr); }
   .hero-l { border-right: 0; border-bottom: 1px solid var(--line); padding: 48px 20px 40px; }
-  .hero h1 { font-size: clamp(110px, 30vw, 200px); }
+  .hero h1 { font-size: clamp(92px, 30vw, 200px); }
   .slides { min-height: 0; aspect-ratio: 4 / 5; }
   .strip > div { padding: 20px; }
   .strip > div + div { border-left: 0; border-top: 1px solid var(--line); }
@@ -403,6 +403,7 @@ section[id] { scroll-margin-top: 0; }
   .plus { margin-right: 16px; }
   .acc-body p.body { padding: 0 16px 24px; }
   .contact-main { padding: 72px 20px 56px; }
+  .email { font-size: min(22px, 4.8vw); } /* keeps hello@ellenivanovic.com on one line on phones */
   .say { font-size: clamp(110px, 34vw, 200px); }
   .rail { border-left: 0; border-top: 1px solid var(--line); flex-direction: row; }
   .rail a { flex: 1; aspect-ratio: auto; height: 64px; border-top: 0; }
